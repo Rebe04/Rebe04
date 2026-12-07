@@ -15,6 +15,8 @@ Most of my work starts with a messy request ("this process is a mess, can you he
 
 - 📸 **[PhotoSpeed](https://github.com/Rebe04/photo-speed)**: a marketplace for sports event photos, with bib OCR, face search, Wompi payments and automatic payouts. Live at [photospeed.com.co](https://photospeed.com.co).
 - 🩺 **[Bella Health](https://github.com/Rebe04/bella-app-demo)**: an international doctor search and medical consultation platform. Live at [bella-health.com](https://bella-health.com).
+- 🏛️ **[SIGC](https://github.com/Rebe04/SIGC)**: a knowledge management intranet for public entities, with documents, an LMS, real-time chat and staff handovers. In production at a city hall.
+- 🧽 **[Maidora](https://github.com/Rebe04/maidora)**: the website, CMS and booking system for a cleaning company in Adelaide, Australia. Live at [maidora.au](https://maidora.au).
 - 🛠️ **[GTI](https://github.com/Rebe04/GTI)**: an IT management system for a city hall, with help desk tickets, equipment inventory, maintenance, licenses and a knowledge base.
 - 🌱 **[Aptitud Productiva](https://github.com/Rebe04/hackathon-giz)**: built in 2 days for a GIZ hackathon. It crosses cadastre and open land-suitability data to tell people if their land fits a productive project, with an AI report.
 
