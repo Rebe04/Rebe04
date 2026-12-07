@@ -14,9 +14,9 @@ Most of my work starts with a messy request ("this process is a mess, can you he
 **Featured projects**
 
 - 📸 **[PhotoSpeed](https://github.com/Rebe04/photo-speed)**: a marketplace for sports event photos, with bib OCR, face search, Wompi payments and automatic payouts. Live at [photospeed.com.co](https://photospeed.com.co).
-- 🩺 **[Bella Health](https://github.com/Rebe04/bella-app-demo)**: an international doctor search and medical consultation platform.
+- 🩺 **[Bella Health](https://github.com/Rebe04/bella-app-demo)**: an international doctor search and medical consultation platform. Live at [bella-health.com](https://bella-health.com).
 - 🛠️ **[GTI](https://github.com/Rebe04/GTI)**: an IT management system for a city hall, with help desk tickets, equipment inventory, maintenance, licenses and a knowledge base.
-- 🌄 **[San Martín es tu Destino](https://github.com/Rebe04/sanmartinestudestino)**: the public tourism platform for San Martín, Meta.
+- 🌱 **[Aptitud Productiva](https://github.com/Rebe04/hackathon-giz)**: built in 2 days for a GIZ hackathon. It crosses cadastre and open land-suitability data to tell people if their land fits a productive project, with an AI report.
 
 **Outside of code**, I'm an event photographer and video editor, which is why I care about how things look and feel.
 
